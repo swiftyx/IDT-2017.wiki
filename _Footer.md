@@ -1,0 +1,1 @@
+Copyright © 2016-2017 Swifty X. All rights reserved.
